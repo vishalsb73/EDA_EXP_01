@@ -1,7 +1,7 @@
 # IPL Dataset Analysis 
 
-### Developed by: Chidroop M J
-### Registered number: 212225240029
+### Developed by: vishal s b
+### Registered number: 212225220121
 
 ## Experiment Title
 **Exploratory Data Analysis (EDA) and Data Preprocessing on the IPL Matches Dataset**
